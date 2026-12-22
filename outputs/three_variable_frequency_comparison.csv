@@ -1,0 +1,22 @@
+Dataset,Age_Group,Breast,Intermediate (>2–5 cm),Large (>5 cm),Small (≤2 cm)
+Calabar (Malignant),30-39,left,4,4,0
+Calabar (Malignant),30-39,right,5,4,0
+Calabar (Malignant),40-49,left,8,8,2
+Calabar (Malignant),40-49,right,5,12,1
+Calabar (Malignant),50-59,left,1,5,2
+Calabar (Malignant),50-59,right,4,11,0
+Calabar (Malignant),60-69,left,1,4,1
+Calabar (Malignant),60-69,right,1,5,0
+Calabar (Malignant),70-79,left,0,1,0
+Calabar (Malignant),70-79,right,0,1,0
+Ljubljana,20-29,right,1,0,0
+Ljubljana,30-39,left,16,0,5
+Ljubljana,30-39,right,10,0,5
+Ljubljana,40-49,left,32,1,8
+Ljubljana,40-49,right,40,1,8
+Ljubljana,50-59,left,45,0,11
+Ljubljana,50-59,right,25,3,12
+Ljubljana,60-69,left,18,1,11
+Ljubljana,60-69,right,18,2,7
+Ljubljana,70-79,left,1,0,3
+Ljubljana,70-79,right,2,0,0

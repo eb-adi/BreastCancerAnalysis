@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+.ipynb_checkpoints/
+Dataset/private/
+Ljubljana_Breast_Cancer.csv
+Breast Cancer Dataset Ljubljana
+Dataset_Kaggle
+Rotterdam_Breast_Cancer.csv
+
+# Keep the filtered datasets
+!Dataset/filtered_dataset1.csv
+!Dataset/filtered_dataset2.csv
+!Dataset/filtered_dataset3.csv
+
+
+# Virtual environments
+.venv

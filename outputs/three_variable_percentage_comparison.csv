@@ -1,0 +1,48 @@
+Dataset,Age_Group,Breast,Tumor_Size_Group,Percentage
+Calabar (Malignant),30-39,left,Intermediate (>2–5 cm),50.0
+Calabar (Malignant),30-39,left,Large (>5 cm),50.0
+Calabar (Malignant),30-39,right,Intermediate (>2–5 cm),55.55555555555556
+Calabar (Malignant),30-39,right,Large (>5 cm),44.44444444444444
+Calabar (Malignant),40-49,left,Intermediate (>2–5 cm),44.44444444444444
+Calabar (Malignant),40-49,left,Large (>5 cm),44.44444444444444
+Calabar (Malignant),40-49,left,Small (≤2 cm),11.11111111111111
+Calabar (Malignant),40-49,right,Intermediate (>2–5 cm),27.77777777777778
+Calabar (Malignant),40-49,right,Large (>5 cm),66.66666666666666
+Calabar (Malignant),40-49,right,Small (≤2 cm),5.555555555555555
+Calabar (Malignant),50-59,left,Intermediate (>2–5 cm),12.5
+Calabar (Malignant),50-59,left,Large (>5 cm),62.5
+Calabar (Malignant),50-59,left,Small (≤2 cm),25.0
+Calabar (Malignant),50-59,right,Intermediate (>2–5 cm),26.666666666666668
+Calabar (Malignant),50-59,right,Large (>5 cm),73.33333333333333
+Calabar (Malignant),60-69,left,Intermediate (>2–5 cm),16.666666666666664
+Calabar (Malignant),60-69,left,Large (>5 cm),66.66666666666666
+Calabar (Malignant),60-69,left,Small (≤2 cm),16.666666666666664
+Calabar (Malignant),60-69,right,Intermediate (>2–5 cm),16.666666666666664
+Calabar (Malignant),60-69,right,Large (>5 cm),83.33333333333334
+Calabar (Malignant),70-79,left,Large (>5 cm),100.0
+Calabar (Malignant),70-79,right,Large (>5 cm),100.0
+Ljubljana,20-29,right,Intermediate (>2–5 cm),100.0
+Ljubljana,30-39,left,Intermediate (>2–5 cm),76.19047619047619
+Ljubljana,30-39,left,Small (≤2 cm),23.809523809523807
+Ljubljana,30-39,right,Intermediate (>2–5 cm),66.66666666666666
+Ljubljana,30-39,right,Small (≤2 cm),33.33333333333333
+Ljubljana,40-49,left,Intermediate (>2–5 cm),78.04878048780488
+Ljubljana,40-49,left,Large (>5 cm),2.4390243902439024
+Ljubljana,40-49,left,Small (≤2 cm),19.51219512195122
+Ljubljana,40-49,right,Intermediate (>2–5 cm),81.63265306122449
+Ljubljana,40-49,right,Large (>5 cm),2.0408163265306123
+Ljubljana,40-49,right,Small (≤2 cm),16.3265306122449
+Ljubljana,50-59,left,Intermediate (>2–5 cm),80.35714285714286
+Ljubljana,50-59,left,Small (≤2 cm),19.642857142857142
+Ljubljana,50-59,right,Intermediate (>2–5 cm),62.5
+Ljubljana,50-59,right,Large (>5 cm),7.5
+Ljubljana,50-59,right,Small (≤2 cm),30.0
+Ljubljana,60-69,left,Intermediate (>2–5 cm),60.0
+Ljubljana,60-69,left,Large (>5 cm),3.3333333333333335
+Ljubljana,60-69,left,Small (≤2 cm),36.666666666666664
+Ljubljana,60-69,right,Intermediate (>2–5 cm),66.66666666666666
+Ljubljana,60-69,right,Large (>5 cm),7.4074074074074066
+Ljubljana,60-69,right,Small (≤2 cm),25.925925925925924
+Ljubljana,70-79,left,Intermediate (>2–5 cm),25.0
+Ljubljana,70-79,left,Small (≤2 cm),75.0
+Ljubljana,70-79,right,Intermediate (>2–5 cm),100.0
