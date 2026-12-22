@@ -116,14 +116,12 @@ Ljubljana:	Age group, menopause, tumour-size interval, involved nodes, malignanc
 SEER:	Age, tumour size, race and cancer stage 
 
 **DATA CLEANING AND PREPROCESSING**
-- **Variable selection:** kept the relevant columns from the Ljubljana, Calabar and SEER datasets.
-- **Missing values:** treated `?` (Ljubljana) and `#` (Calabar) as missing. Records missing a variable needed for an analysis were excluded from it.
-- **Duplicates:** checked but retained, as matching values do not show that two records are the same patient.
-- **Case selection:** Calabar was restricted to malignant cases (93 of 213).
-- **Tumour size:** harmonised to Small (≤2 cm), Intermediate (>2–5 cm) and Large (>5 cm). Ljubljana intervals were classified by midpoint; SEER (mm) and Calabar (cm) units were converted.
-- **Age:** grouped into 10-year bands.
-- **Menopausal status:** recoded to premenopausal or postmenopausal.
-
+- Calabar was restricted to malignant cases (93 records).
+- Tumour sizes were harmonised into three categories.
+- Ljubljana tumour-size intervals were classified using their midpoints.
+- Menopause categories were standardised across the three datasets where available.
+- Missing observations were excluded only from analyses requiring the affected variables.
+  
 **DATA ANALYSIS**
 - Involved lymph nodes (Ljubljana, Calabar)
 - Tumour size by age group and breast side (Ljubljana, Calabar)
