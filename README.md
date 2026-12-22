@@ -146,17 +146,54 @@ Each observation represents an individual female patient diagnosed with the spec
 - Survival months
 - Status	(Patient's recorded vital status (Alive or Dead))
 
-Dataset 4: Rotterdam Breast Cancer Dataset – Netherlands (URL: https://github.com/lightbluetitan/oncodatasets/blob/main/data/BRCA2BreastCancer_df.rda)
-
+Dataset 4: Rotterdam Breast Cancer Dataset – Netherlands 
 - Original source: Rotterdam Tumour Bank
 - Repository:	R survival and AF packages
 - Data period	1978–1993
 - Research reference:	Royston and Altman (2013)
 
+**Accessing the Rotterdam Breast Cancer Dataset Using R**
+
+The Rotterdam breast cancer dataset (`rott2`) was obtained from the `AF` R package. The dataset was downloaded directly from the package's GitHub repository link above and exported as a CSV file for use in the Python analysis.
+
+**1. Download the dataset**
+
+```r
+download.file(
+  "https://raw.githubusercontent.com/cran/AF/master/data/rott2.rda",
+  destfile = "rott2.rda",
+  mode = "wb"
+)
+```
+
+**2. Load the dataset into R**
+
+```r
+load("rott2.rda")
+```
+
+**3. Export the dataset to CSV**
+
+```r
+write.csv(
+  rott2,
+  "Rotterdam_Breast_Cancer.csv",
+  row.names = FALSE
+)
+```
+
+The resulting `Rotterdam_Breast_Cancer.csv` file can then be imported into Python using pandas:
+
+```python
+import pandas as pd
+
+fds4 = pd.read_csv("Rotterdam_Breast_Cancer.csv")
+```
+
+**Source:** [AF R package – Rotterdam dataset](https://github.com/cran/AF)
 
 The dataset was used in research by Patrick Royston and Douglas Altman on the external validation of prognostic models. It contains clinical information from women who underwent breast cancer surgery and were subsequently followed for outcomes such as relapse, metastasis and death.
 
-For this project, I chose rott2 (BRCA2) dataset that contains 18 variables and includes additional metastasis-related information.
 
 The variables recorded in the rott2 dataset are:
 
