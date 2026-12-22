@@ -1,4 +1,4 @@
-**INTRODUCTION (RESEARCH OVERVIEW AND MOTIVATION)**
+**A COMPARATIVE BREAST CANCER STUDY THREE REGIONS (AFRICA, EORPE AND THE UNITED STATES)**
 
 This project focuses on breast cancer in women and explores differences in its presentation and outcomes across countries with varying levels of healthcare resources.
 
@@ -6,6 +6,77 @@ This project focuses on breast cancer in women and explores differences in its p
 I am particularly interested in the contrast between high-income countries and countries like Nigeria, where access to advanced diagnostic equipment, screening and specialised treatment can be limited. I want to investigate whether these differences are reflected in breast cancer trends and patient outcomes.
 
 Using available datasets from different geographical settings, this project will examine breast cancer patterns over time, focusing on age distribution, tumour size and characteristics, year of diagnosis, cancer stage, diagnostic methods and mortality where data are available. Ultimately, I hope to better understand the disparities in breast cancer presentation and outcomes and the challenges faced by patients in resource-limited healthcare settings.
+
+
+**GIT URL**: https://github.com/eb-adi/BreastCancerAnalysis
+**INSTALLATION AND SETUP**
+
+This project uses [uv](https://docs.astral.sh/uv/) for Python environment and dependency management.
+
+Prerequisites
+
+- Python 3.15 or later
+- [uv](https://docs.astral.sh/uv/getting-started/installation/) package manager
+- Git
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/eb-adi/BreastCancerAnalysis.git
+cd BreastCancerAnalysis
+```
+
+2. Install dependencies
+
+If uv is not already installed, follow the [official uv installation instructions](https://docs.astral.sh/uv/getting-started/installation/).
+
+Install the project dependencies, including the development dependencies required for Jupyter:
+
+```bash
+uv sync --all-groups
+```
+
+This command creates a virtual environment and installs the dependencies specified in `pyproject.toml`, using `uv.lock` to maintain consistent package versions.
+
+### 3. Run the notebooks
+
+Launch Jupyter Notebook interface:
+
+```bash
+uv run jupyter notebook
+```
+
+Open the relevant notebooks in the `notebooks/` directory and execute the cells to reproduce the analysis.
+
+**DATA ACQUISITION AND PREPARATION**
+
+The project uses breast cancer datasets from Nigeria, Slovenia, the Netherlands and the United States.
+
+**DATA ACQUISITION**
+
+The original datasets were obtained from the following sources:
+
+- **Slovenia (Ljubljana):** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/14/breast+cancer)
+- **Nigeria (Calabar):** [Kaggle – Breast Cancer Prediction](https://www.kaggle.com/datasets/fatemehmehrparvar/breast-cancer-prediction)
+- **United States (SEER):** [Kaggle – Breast Cancer Dataset](https://www.kaggle.com/datasets/reihanenamdari/breast-cancer)
+- **Netherlands (Rotterdam):** Rotterdam breast cancer cohort, obtained through the R `AF` package.
+
+**DATA PREPARATION**
+The datasets were cleaned and prepared before analysis. The main preparation steps included:
+
+- Selecting relevant clinical and demographic variables from each dataset.
+- Handling missing values and inconsistent entries.
+- Restricting the Calabar dataset to malignant breast cancer cases for the comparative cancer analysis.
+- Standardising age groups and menopausal status where applicable.
+- Converting tumour size measurements to a common unit where necessary and harmonising them into three categories:
+  - Small (≤2 cm)
+  - Intermediate (>2–5 cm)
+  - Large (>5 cm)
+- Retaining only the variables required for each specific analysis.
+
+The filtered datasets used in the analysis are stored in the `Dataset/` directory. If these files are available in the cloned repository, no additional data download is required to run the analyses using those prepared datasets.
+
+
 
 **DATASET DESCRIPTION**
 
